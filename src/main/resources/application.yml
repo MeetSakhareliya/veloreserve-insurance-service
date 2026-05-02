@@ -1,0 +1,10 @@
+server:
+  port: 8083
+
+grpc:
+  server:
+    port: 9090
+
+spring:
+  application:
+    name: insurance-service
